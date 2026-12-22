@@ -1,76 +1,83 @@
+<br>
+
+<div align="center">
+  <img src="./earth.svg" width="320" alt="Rotating ASCII Earth">
+</div>
+
+<br>
+
 <div align="center">
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3500&pause=1500&color=888888&center=true&vCenter=true&width=600&lines=Hello%2C+World._;I'm+Faizal+Reza+Abdillah._" alt="Typing animation" />
-
-<br/>
+# Faizal Reza Abdillah
 
 <sub>SOFTWARE ENGINEERING　 /　 CLOUD COMPUTING　 /　 DEVOPS</sub>
 
-<br/>
-<br/>
-
 </div>
+
+<br>
+<br>
+
+I'm an Informatics student at **Universitas Brawijaya** with an interest
+in software engineering, cloud computing, and infrastructure.
+
+I enjoy understanding how things work beneath the surface, from writing
+application code to exploring the infrastructure that keeps it running.
+
+<br>
 
 ---
 
-### About
+<br>
 
-I'm an Informatics student at **Universitas Brawijaya**, interested in
-software engineering, cloud computing, and DevOps.
+### 01　 /　 Technologies
 
-I enjoy exploring how software and infrastructure work together,
-from building applications to understanding the systems behind them.
-Most of my learning comes from experimenting, building personal projects,
-and figuring things out along the way.
+<br>
 
-<br/>
+<table>
+  <tr>
+    <td width="180"><sub>FRONTEND</sub></td>
+    <td>Next.js　 React　 TypeScript　 Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><sub>BACKEND</sub></td>
+    <td>Go　 PostgreSQL　 Redis</td>
+  </tr>
+  <tr>
+    <td><sub>INFRASTRUCTURE</sub></td>
+    <td>AWS　 Terraform　 Docker　 Cloudflare</td>
+  </tr>
+  <tr>
+    <td><sub>ENVIRONMENT</sub></td>
+    <td>Arch Linux　 Git　 GitHub Actions　 Bash</td>
+  </tr>
+  <tr>
+    <td><sub>OTHERS</sub></td>
+    <td>Figma　 Vercel</td>
+  </tr>
+</table>
 
-### Technology
+<br>
+<br>
 
-<sub>FRONTEND</sub>
+### 02　 /　 Elsewhere
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="38" />
-</p>
+<br>
 
-<sub>BACKEND & DATABASE</sub>
+<a href="https://www.linkedin.com/in/faizal-reza-abdillah/">LinkedIn ↗</a>
+　　 
+<a href="https://instagram.com/faizal.rezaa">Instagram ↗</a>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,postgres,redis&theme=dark" height="38" />
-</p>
-
-<sub>CLOUD & INFRASTRUCTURE</sub>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,cloudflare&theme=dark" height="38" />
-</p>
-
-<sub>TOOLS & PLATFORMS</sub>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,bash&theme=dark" height="38" />
-</p>
-
-<br/>
-
-### Elsewhere
-
-[LinkedIn ↗](https://www.linkedin.com/in/faizal-reza-abdillah/)
-　·　
-[Instagram ↗](https://instagram.com/faizal.rezaa)
-
-<br/>
+<br>
+<br>
 
 ---
 
 <div align="center">
 
-<br/>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=4000&pause=2000&color=888888&center=true&vCenter=true&width=500&lines=Learning+by+building.;One+project+at+a+time." alt="Footer animation" />
+<sub>7°58′ S　 112°38′ E　　 /　　 MALANG, INDONESIA　　 /　　 UTC+7</sub>
 
-<br/>
+<br>
 
 </div>

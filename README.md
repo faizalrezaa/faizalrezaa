@@ -1,111 +1,98 @@
-<div align="center">
+<sub>HELLO, WORLD.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0e7490&height=210&section=header&text=Faizal%20Reza%20Abdillah&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Cloud%20Infrastructure%20%20%7C%20%20Backend%20Engineering&descSize=15&descAlignY=55&descColor=cbd5e1"/>
+# Faizal Reza Abdillah
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1800&color=0891B2&center=true&vCenter=true&width=500&lines=Informatics+Student;Aspiring+Cloud+Engineer;Building+with+Go;Exploring+the+AWS+ecosystem;Curious+about+how+things+work."/>
+**Full-Stack Developer · Aspiring Cloud Engineer**
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1500&color=8B949E&width=650&height=35&lines=From+interfaces+to+infrastructure.;Building.+Learning.+Exploring.;Turning+curiosity+into+creation." />
 
-<sub>UNIVERSITAS BRAWIJAYA　 •　 MALANG, INDONESIA</sub>
+---
 
-</div>
+<table>
+<tr>
+<td width="65%" valign="top">
 
-<br>
+### About me
 
-## About me
+I'm an Informatics student at Universitas Brawijaya, Indonesia, with a background in full-stack development and a growing interest in cloud engineering.
 
-I'm **Faizal**, an Informatics student passionate about cloud infrastructure, backend engineering, and computer networking.
+I enjoy building applications from end to end, exploring new technologies, and understanding how software and infrastructure work together.
 
-My journey started with frontend development, gradually shifting toward the infrastructure that makes applications run. I'm particularly interested in how systems communicate, scale, and remain secure.
+Currently, I'm expanding my knowledge of cloud architecture, networking, security, and infrastructure automation.
 
-I enjoy learning through hands-on experimentation and understanding the reasoning behind every technical decision.
+</td>
+<td width="35%" align="center">
 
-<br>
+<img width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- ☁️ Currently working toward AWS Solutions Architect Associate.
-- 🌐 Deepening my understanding of networking and cloud security.
-- ⚙️ Exploring infrastructure automation with Terraform.
-- 🐧 Enjoying Linux and terminal-based workflows.
-- 🌱 Open to internship opportunities and collaboration.
-
-<br>
-
-## Technology stack
-
-<div align="center">
+</td>
+</tr>
+</table>
 
 <br>
+
+<sub>01 — TECHNOLOGIES</sub>
+
+## My toolkit
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=dark"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Backend Development**
+
+<img src="https://skillicons.dev/icons?i=go,nodejs,express,postgres,redis&theme=dark"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **Cloud & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,cloudflare&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,cloudflare&theme=dark"/>
 
-<br><br>
+</td>
+<td width="50%" valign="top">
 
-**Backend & Database**
+**Tools & Workflow**
 
-<img src="https://skillicons.dev/icons?i=go,nodejs,express,postgres,redis&theme=dark" height="45"/>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,githubactions,figma&theme=dark"/>
 
-<br><br>
-
-**Frontend & Design**
-
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma&theme=dark" height="45"/>
-
-<br><br>
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode&theme=dark" height="45"/>
-
-</div>
-
-<br><br>
-
-## A little more about me
-
-```go
-package main
-
-var faizal = Developer{
-    Location:   "Indonesia",
-    Education:  "Universitas Brawijaya",
-    Major:      "Informatics",
-    Focus:      "Cloud Engineering",
-
-    Interests: []string{
-        "Cloud Architecture",
-        "Computer Networking",
-        "Backend Systems",
-        "Infrastructure Automation",
-        "Minimalist Design",
-    },
-
-    BeyondCode: []string{
-        "Strength Training",
-        "Football",
-        "Gaming",
-    },
-
-    Goal: "Build reliable, secure and efficient systems.",
-}
-```
+</td>
+</tr>
+</table>
 
 <br>
 
-## Currently learning
+<sub>02 — CURRENT DIRECTION</sub>
 
-<div align="center">
+## What I'm exploring
 
-| Area | Current Focus |
-| :--- | :--- |
-| Cloud Architecture | AWS Solutions Architect Associate |
-| Networking | VPC, Routing, DNS, Load Balancing |
-| Security | IAM, Network Security, Access Control |
-| Automation | Terraform, CI/CD |
-| Cost Optimization | FinOps Fundamentals |
+- Cloud architecture and distributed systems
+- Computer networking and cloud security
+- Infrastructure as code and automation
+- Modern full-stack application development
+- Cloud cost optimization
 
-</div>
+Currently preparing for the **AWS Solutions Architect Associate** certification.
+
+<br>
+
+<sub>03 — BEYOND THE SCREEN</sub>
+
+## A little more personal
+
+Outside of technology, I enjoy strength training, gaming, football, and minimalist design.
+
+I value curiosity, independence, and continuous improvement. There's always something new to learn and a better way to build things.
 
 <br>
 
@@ -113,16 +100,12 @@ var faizal = Developer{
 
 <div align="center">
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=2000&color=8B949E&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+building.;Never+stop+learning." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=2500&color=64748B&center=true&vCenter=true&width=500&lines=Learning+by+doing.;Understanding+before+automating.;Building+one+step+at+a+time."/>
-
-<br><br>
-
-<sub>OPEN TO INTERNSHIPS　 /　 REMOTE OPPORTUNITIES　 /　 COLLABORATION</sub>
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-238636?style=flat-square"/>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0e7490&height=110&section=footer"/>
+<sub>Universitas Brawijaya · Indonesia</sub>
 
 </div>

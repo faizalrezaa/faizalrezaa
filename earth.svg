@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 400 320"
+     width="400"
+     height="320">
+
+  <style>
+    .land {
+      fill: #30363d;
+      font-family: "Courier New", monospace;
+      font-size: 8px;
+      font-weight: bold;
+      white-space: pre;
+    }
+
+    .grid {
+      fill: none;
+      stroke: #888;
+      stroke-width: .6;
+      opacity: .3;
+    }
+
+    .label {
+      font-family: monospace;
+      font-size: 8px;
+      letter-spacing: 2px;
+      fill: #888;
+    }
+
+    .rotation {
+      animation: rotate 28s linear infinite;
+    }
+
+    .signal {
+      animation: blink 3s ease-in-out infinite;
+    }
+
+    @keyframes rotate {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-480px); }
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: .2; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .land {
+        fill: #d1d5db;
+      }
+      .grid {
+        stroke: #9ca3af;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rotation, .signal {
+        animation: none;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <clipPath id="sphere">
+      <circle cx="200" cy="150" r="116"/>
+    </clipPath>
+
+    <radialGradient id="fade">
+      <stop offset="55%" stop-color="white"/>
+      <stop offset="100%" stop-color="#555"/>
+    </radialGradient>
+
+    <mask id="shading">
+      <circle cx="200" cy="150" r="116" fill="url(#fade)"/>
+    </mask>
+
+    <g id="world" class="land" xml:space="preserve">
+
+      <text x="0" y="48">          .::+###++:.           .+####+.                    .::+######+::.</text>
+      <text x="0" y="56">      .:+#@@@@@@@@@@#+:.       +@@@@@@@+         .::+##@@@@@@@@@@@@@@@@@@@@##+:. </text>
+      <text x="0" y="64">  .:+#@@@@@@@@@@@@@@@@@#+.      #@@@@@#      .+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##+.</text>
+      <text x="0" y="72"> .+#@@@@@@@@@@@@@@@@@@@@@@+      +@@#+     .+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#+.</text>
+      <text x="0" y="80"> +@@@@@@@@@@@@@@@@@@@@@@@:        ::       #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</text>
+      <text x="0" y="88">  +#@@@@@@@@@@@@@@@@@@@#:.              .:+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#:</text>
+      <text x="0" y="96">    .+@@@@@@@@@@@@@@@@@+              .+#@@@@@@@###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+.</text>
+      <text x="0" y="104">      #@@@@@@@@@@@@@@#+               :@@@@@#+:   :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#.</text>
+      <text x="0" y="112">      :@@@@@@@@@@@@@+.                .:+++:.  .:+##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+.  +</text>
+      <text x="0" y="120">       +@@@@@@@@@@#+.                 .+#########+:.+@@@@@@@@@@@@@@@@@@@@@@@@@@@+   .:</text>
+      <text x="0" y="128">        :#@@@@@@@+.                 .+@@@@@@@@@@@@#+.:#@@@@@@@@@@@@@@@@@@@@@@#+.   :</text>
+      <text x="0" y="136">          +@@@@+.                 .+@@@@@@@@@@@@@@@@#+. :#@@@@@@@@@@@@@@@@@#+.   .+</text>
+      <text x="0" y="144">           :##+.                 +@@@@@@@@@@@@@@@@@@@@+   .+@@@@@#+.:#@@@@+.    :</text>
+      <text x="0" y="152">             :+:.  .::.          #@@@@@@@@@@@@@@@@@@@@@#.   +@@@+     :@@#+.</text>
+      <text x="0" y="160">               .+#####+:.         +@@@@@@@@@@@@@@@@@@@@+.    :#+.       .+##+. .:</text>
+      <text x="0" y="168">                #@@@@@@@@#+.       :+#@@@@@@@@@@@@@@@@#        :          .:++..:+:.</text>
+      <text x="0" y="176">                +@@@@@@@@@@@#+.       :@@@@@@@@@@@@@@+                  .:+:..:++:..::.</text>
+      <text x="0" y="184">                 #@@@@@@@@@@@@#+       +@@@@@@@@@@@@+.                         .:++:.</text>
+      <text x="0" y="192">                 :@@@@@@@@@@@@@+        #@@@@@@@@@@#.                   .:+###+:.</text>
+      <text x="0" y="200">                  +@@@@@@@@@@@+         :@@@@@@@@@+. +.              .+#@@@@@@@@##+.</text>
+      <text x="0" y="208">                   #@@@@@@@@#+           +@@@@@@@+  :#              +@@@@@@@@@@@@@@+</text>
+      <text x="0" y="216">                   :@@@@@@@+.             #@@@@#+   +:              #@@@@@@@@@@@@@@#</text>
+      <text x="0" y="224">                    +@@@@#+               :@@@+.                    .+##+::+#@@@@@+.  .:</text>
+      <text x="0" y="232">                    :@@@+.                 .:.                              .+##+.  .+</text>
+      <text x="0" y="240">                     #@+.                                                       .:</text>
+      <text x="0" y="248">                     :+.                         .:.</text>
+      <text x="0" y="256">    .:.     .:::..          .::+#######+++++###########+++:::...       ..::::.</text>
+
+    </g>
+
+  </defs>
+
+  <!-- Outer orbital ring -->
+
+  <ellipse cx="200" cy="150"
+           rx="171" ry="46"
+           transform="rotate(-23 200 150)"
+           class="grid"
+           stroke-dasharray="2 4"/>
+
+  <!-- Globe wireframe -->
+
+  <g class="grid">
+
+    <circle cx="200" cy="150" r="116"/>
+
+    <ellipse cx="200" cy="150" rx="85" ry="116"/>
+    <ellipse cx="200" cy="150" rx="45" ry="116"/>
+
+    <path d="M200 34 V266"/>
+
+    <path d="M84 150 H316"/>
+    <path d="M91 110 Q200 135 309 110"/>
+    <path d="M91 190 Q200 165 309 190"/>
+    <path d="M116 70 Q200 95 284 70"/>
+    <path d="M116 230 Q200 205 284 230"/>
+
+  </g>
+
+  <!-- Moving ASCII continents -->
+
+  <g clip-path="url(#sphere)" mask="url(#shading)">
+    <g class="rotation">
+      <use xlink:href="#world" x="0"/>
+      <use xlink:href="#world" x="480"/>
+    </g>
+  </g>
+
+  <!-- Orbital marker -->
+
+  <g transform="rotate(-23 200 150)">
+    <circle cx="371" cy="150" r="2.5"
+            fill="#888" class="signal"/>
+    <circle cx="371" cy="150" r="6"
+            class="grid"/>
+  </g>
+
+  <!-- Technical details -->
+
+  <g class="grid">
+    <path d="M42 42 H58 M42 42 V58"/>
+    <path d="M358 42 H342 M358 42 V58"/>
+    <path d="M42 258 H58 M42 258 V242"/>
+    <path d="M358 258 H342 M358 258 V242"/>
+  </g>
+
+  <text x="200" y="299"
+        text-anchor="middle"
+        class="label">FIG. 01 — EARTH</text>
+
+</svg>

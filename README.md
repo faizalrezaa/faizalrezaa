@@ -1,49 +1,76 @@
-# 👋 Hi there!
+<div align="center">
 
-I'm a Computer Science student passionate about software development, with a focus on backend engineering and full-stack development. I enjoy exploring how different technologies work together and building personal projects to strengthen my skills and gain hands-on experience.
+<br/>
 
-## 🧰 Tech Stack
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3500&pause=1500&color=888888&center=true&vCenter=true&width=600&lines=Hello%2C+World._;I'm+Faizal+Reza+Abdillah._" alt="Typing animation" />
 
-### Frontend
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
+<sub>SOFTWARE ENGINEERING　 /　 CLOUD COMPUTING　 /　 DEVOPS</sub>
 
-### Backend & Database
+<br/>
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-</p>
-
-### Technologies & Tools
-
-<p> 
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />  
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" /> 
-</p>
-
-## 🌐 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/faizal-reza-abdillah/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/faizal.rezaa">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <i>Learning, building, and improving one project at a time.</i>
+### About
+
+I'm an Informatics student at **Universitas Brawijaya**, interested in
+software engineering, cloud computing, and DevOps.
+
+I enjoy exploring how software and infrastructure work together,
+from building applications to understanding the systems behind them.
+Most of my learning comes from experimenting, building personal projects,
+and figuring things out along the way.
+
+<br/>
+
+### Technology
+
+<sub>FRONTEND</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="38" />
 </p>
 
+<sub>BACKEND & DATABASE</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,postgres,redis&theme=dark" height="38" />
+</p>
+
+<sub>CLOUD & INFRASTRUCTURE</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,cloudflare&theme=dark" height="38" />
+</p>
+
+<sub>TOOLS & PLATFORMS</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,bash&theme=dark" height="38" />
+</p>
+
+<br/>
+
+### Elsewhere
+
+[LinkedIn ↗](https://www.linkedin.com/in/faizal-reza-abdillah/)
+　·　
+[Instagram ↗](https://instagram.com/faizal.rezaa)
+
+<br/>
+
+---
+
+<div align="center">
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=4000&pause=2000&color=888888&center=true&vCenter=true&width=500&lines=Learning+by+building.;One+project+at+a+time." alt="Footer animation" />
+
+<br/>
+
+</div>
